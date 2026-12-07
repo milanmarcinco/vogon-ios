@@ -17,7 +17,7 @@
 /* Begin PBXFileReference section */
 		B71AC5B82E93985C008B76A5 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		B7B6F5F12ECCA91600CFC417 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
-		B7F60E992E1C23AF00F0827D /* Vogon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Vogon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7F60E992E1C23AF00F0827D /* Vogon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = Vogon.app; path = "/Users/milanmarcinco/Projects/vogon/vogon-ios/build/Debug-iphoneos/Vogon.app"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -60,17 +60,8 @@
 			children = (
 				B71AC5B82E93985C008B76A5 /* Localizable.xcstrings */,
 				B7F60E9B2E1C23AF00F0827D /* Vogon */,
-				B7F60E9A2E1C23AF00F0827D /* Products */,
 				B7B6F5F12ECCA91600CFC417 /* App.xcconfig */,
 			);
-			sourceTree = "<group>";
-		};
-		B7F60E9A2E1C23AF00F0827D /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				B7F60E992E1C23AF00F0827D /* Vogon.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -131,7 +122,7 @@
 				B75F69642ECBCCBE0022720D /* XCRemoteSwiftPackageReference "swiftui-toasts" */,
 			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = B7F60E9A2E1C23AF00F0827D /* Products */;
+			productRefGroup = B7F60E902E1C23AE00F0827D;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
