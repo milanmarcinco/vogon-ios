@@ -7,6 +7,9 @@
     "⚙️ General" : {
 
     },
+    "🌫️ CO2" : {
+
+    },
     "🐸 %@" : {
 
     },
@@ -38,6 +41,9 @@
 
     },
     "Account" : {
+
+    },
+    "Advanced" : {
 
     },
     "Amount of time asleep in minutes between sensor reads." : {
@@ -84,6 +90,9 @@
         }
       }
     },
+    "Height of the device above sea level in metres (0–3000). The sensor uses it to correct its CO2 reading, so set the real elevation. Takes effect after a reboot." : {
+
+    },
     "MQTT Broker URL" : {
 
     },
@@ -94,6 +103,9 @@
 
     },
     "Number of readings to average for each sensor read." : {
+
+    },
+    "OK" : {
 
     },
     "Open" : {
@@ -118,6 +130,9 @@
 
     },
     "Sign In" : {
+
+    },
+    "Something went wrong" : {
 
     },
     "Status" : {
